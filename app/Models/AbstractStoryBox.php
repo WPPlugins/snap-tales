@@ -24,10 +24,6 @@ abstract class AbstractStoryBox extends AbstractModel
         parent::__construct([
             'title' => [
                 'type' => 'text',
-                'length' => 50,
-                'index' => [
-                    'type' => 'unique'
-                ]
             ],
             'thumbnail' => [
                 'type' => 'text',

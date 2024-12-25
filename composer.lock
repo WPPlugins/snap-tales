@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f4288d5feec9ac4ecea277c39177f7f8",
+    "content-hash": "46b9edea2fd7f0621a1b29855ac12537",
     "packages": [
         {
             "name": "beycanpress/csf",
-            "version": "2.3.5",
+            "version": "2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/BeycanPress/csf.git",
-                "reference": "8abd652032c4f49cbacd9f838d5f987dd80d81a2"
+                "reference": "221ef88595f8debf4a25856ebe9a513e3b7515a1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/BeycanPress/csf/zipball/8abd652032c4f49cbacd9f838d5f987dd80d81a2",
-                "reference": "8abd652032c4f49cbacd9f838d5f987dd80d81a2",
+                "url": "https://api.github.com/repos/BeycanPress/csf/zipball/221ef88595f8debf4a25856ebe9a513e3b7515a1",
+                "reference": "221ef88595f8debf4a25856ebe9a513e3b7515a1",
                 "shasum": ""
             },
             "type": "library",
@@ -29,9 +29,9 @@
             "homepage": "https://github.com/BeycanPress/csf",
             "support": {
                 "issues": "https://github.com/BeycanPress/csf/issues",
-                "source": "https://github.com/BeycanPress/csf/tree/2.3.5"
+                "source": "https://github.com/BeycanPress/csf/tree/2.4.0"
             },
-            "time": "2024-05-01T02:48:38+00:00"
+            "time": "2024-10-10T17:56:32+00:00"
         }
     ],
     "packages-dev": [],

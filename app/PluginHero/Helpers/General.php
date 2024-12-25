@@ -14,7 +14,7 @@ WP_Filesystem();
 
 trait General
 {
-        /**
+    /**
      * @return string
      */
     public static function getCurrentUrl(): string
@@ -49,7 +49,7 @@ trait General
      */
     public static function dateToTimeAgo(string $date): string
     {
-        return human_time_diff(strtotime(wp_date('Y-m-d H:i:s')), strtotime($date)) . esc_html__(' ago', 'snap-tales');
+        return human_time_diff(strtotime(wp_date('Y-m-d H:i:s')), strtotime($date)) . esc_html__(' ago');
     }
 
     /**
@@ -101,7 +101,7 @@ trait General
     {
         $ip = null;
         if (isset($_SERVER['REMOTE_ADDR'])) {
-            $ip = wp_unslash($_SERVER['REMOTE_ADDR']);
+            $ip = wp_unslash(esc_url_raw($_SERVER['REMOTE_ADDR']));
             $ip = rest_is_ip_address($ip);
             if (false === $ip) {
                 $ip = null;

@@ -1,7 +1,7 @@
-<?php if ( ! defined( 'ABSPATH' ) ) exit; ?>
+<?php if (!defined('ABSPATH')) exit; ?>
 <div class="wrap">
     <h1 class="wp-heading-inline">
-        <?php echo esc_html__('BeycanPress Plugins', 'snap-tales'); ?>
+        <?php echo esc_html__('BeycanPress Plugins'); ?>
     </h1>
     <hr class="wp-header-end">
     <br>
@@ -20,7 +20,7 @@
                                 </li>
                             <?php endforeach;
                         else :
-                            echo esc_html__('No product found!', 'snap-tales');
+                            echo esc_html__('No product found!');
                         endif; ?>
                     </ul>
                 </div>

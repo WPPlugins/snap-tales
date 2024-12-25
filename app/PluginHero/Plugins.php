@@ -45,8 +45,8 @@ class Plugins extends Page
             }
 
             parent::__construct([
-                'pageName' => esc_html__('BeycanPress Plugins', 'snap-tales'),
-                'subMenuPageName' => esc_html__('BeycanPress Plugins', 'snap-tales'),
+                'pageName' => esc_html__('BeycanPress Plugins'),
+                'subMenuPageName' => esc_html__('BeycanPress Plugins'),
                 'slug' => 'beycanpress-plugins',
                 'icon' => $this->iconUrl()
             ]);

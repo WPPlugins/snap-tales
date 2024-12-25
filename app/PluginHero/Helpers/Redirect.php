@@ -23,7 +23,7 @@ trait Redirect
     public static function jsRedirect(string $url): void
     {
         $allowedHtml = array_merge_recursive(wp_kses_allowed_html('post'), ['script' => true]);
-        echo wp_kses("<script>window.location.href = '" . esc_url($url) . "'</script>", $allowedHtml);
+        echo wp_kses("<script>window.location.href = '" . esc_url_raw($url) . "'</script>", $allowedHtml);
         die();
     }
 
