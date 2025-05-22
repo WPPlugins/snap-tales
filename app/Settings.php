@@ -98,7 +98,7 @@ class Settings extends PluginHero\Setting
                         'title'   => esc_html__('Integrated with other plugins', 'snap-tales'),
                         'type'    => 'content',
                         'content' => sprintf(
-                            /* translators: %1$s: <br><br>, %2$s: <br><br>, %3$s: <br><br>, %4$s: <b>BuddyPress</b>, <b>PeepSo</b>, <b>bbPress</b> */
+                            /* translators: %1$s: <br><br>, %2$s: <br><br>, %3$s: <br><br>, %4$s: <b>BuddyPress</b>, <b>BuddyBoss</b>, <b>PeepSo</b>, <b>bbPress</b> */
                             esc_html__(
                                 'The current free version already includes blocks for plugins like Elementor, Gutenberg, etc.
                                 %1$s
@@ -113,7 +113,7 @@ class Settings extends PluginHero\Setting
                             '<br><br>',
                             '<br><br>',
                             '<br><br>',
-                            '<b>BuddyPress</b>, <b>PeepSo</b>, <b>bbPress</b>'
+                            '<b>BuddyPress</b>, <b>BuddyBoss</b>, <b>PeepSo</b>, <b>bbPress</b>',
                         ),
                     ],
                 ]

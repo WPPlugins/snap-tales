@@ -2,14 +2,14 @@
 Contributors: BeycanPress
 Tags: Snap Tales, Instagram, Style, Stories, Users
 Requires at least: 5.0
-Tested up to: 6.7.1
+Tested up to: 6.8
 Requires PHP: 8.1
-Stable Tag: 1.0.1
-Version: 1.0.1
+Stable Tag: 1.0.2
+Version: 1.0.2
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Snap Tales - Instagram Style Stories, Integrated with BuddyPress and PeepSo. You can set up Post and Product stories manually or via WP-Admin.
+Snap Tales - Instagram Style Stories, Integrated with BuddyPress, BuddyBoss, PeepSo. You can also set up Post and Product stories by manually.
 
 == Description ==
 
@@ -19,11 +19,11 @@ Spice up your WordPress site and bring Instagram stories with Snap Tales. In add
 
 Snap Tales also has a user stories feature, so your users can independently create their own stories and view other users' stories on your WordPress site.
 
-In addition to the general WordPress user infrastructure, there is also integration with BuddyPress and PeepSo. This way, instead of seeing all users' stories, all users can only see the stories of their BuddyPress friends or users they follow on PeepSo.
+In addition to the general WordPress user infrastructure, there is also integration with BuddyPress, BuddyBoss and PeepSo. This way, instead of seeing all users' stories, all users can only see the stories of their BuddyPress friends, BuddyBoss connections or users they follow on PeepSo.
 
 **Best features:**
 
-With the short code, you can easily use it anywhere. Users can create stories, and just like on Instagram, the stories they have already seen will be marked! You can also set it up so that BuddyPress friends or people they follow on PeepSo can see their stories.
+With the short code, you can easily use it anywhere. Users can create stories, and just like on Instagram, the stories they have already seen will be marked! You can also set it up so that BuddyPress friends, BuddyBoss connections or people they follow on PeepSo can see their stories.
 
 **Maximum mobile compatibility:**
 
@@ -45,6 +45,7 @@ Snap Tales is designed to be fully compatible with mobile devices. You can easil
 * Product stories
 * PeepSo integration
 * bbPress integration
+* BuddyBoss integration
 * BuddyPress integration
 * User story creation limits
 * All features of the free version
@@ -108,6 +109,9 @@ You can easily translate with Loco translate.
 See: **<a href="https://beycanpress.gitbook.io/snap-tales-docs/installation" target="_blank">Snap Tales installation documentation</a>**
 
 == Changelog ==
+
+= 1.0.2 =
+* Fixed: _load_textdomain_just_in_time early call
 
 = 1.0.1 =
 * Fixed: Text domain warning.

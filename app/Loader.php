@@ -54,14 +54,13 @@ class Loader extends PluginHero\Plugin
      */
     public function adminProcess(): void
     {
-        new Pages\AdminStory();
-        new Pages\AdminStoryBox();
-
-        if (file_exists(Helpers::getProp('pluginDir') . '/debug.log')) {
-            new Pages\DebugLogs();
-        }
-
         add_action('init', function (): void {
+            new Pages\AdminStory();
+            new Pages\AdminStoryBox();
+
+            if (file_exists(Helpers::getProp('pluginDir') . '/debug.log')) {
+                new Pages\DebugLogs();
+            }
             new Settings();
         }, 9);
     }

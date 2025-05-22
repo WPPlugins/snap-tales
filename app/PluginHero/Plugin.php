@@ -93,7 +93,9 @@ abstract class Plugin
         Helpers::ajaxAction($this, 'bpDismissNotice');
 
         if (is_admin()) {
-            new Plugins();
+            add_action('init', function (): void {
+                new Plugins();
+            });
         }
     }
 

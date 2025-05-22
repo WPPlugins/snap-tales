@@ -52,7 +52,7 @@ class Post extends Mode
                         if (empty($mediaURL)) {
                             $mediaURL = get_the_post_thumbnail_url($post->ID);
                             if (empty($mediaURL)) {
-                                $mediaURL = Settings::get('default_media_url');
+                                $mediaURL = Settings::get('default_media_url', '');
                             }
                         }
 
@@ -70,7 +70,7 @@ class Post extends Mode
 
                     $storyBoxImage = get_option(
                         "taxonomy_" . $category->term_id . "_image",
-                        Settings::get('default_category_image')
+                        Settings::get('default_category_image', '')
                     );
 
                     /** @var Story $lastStory */
