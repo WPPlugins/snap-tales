@@ -9,7 +9,7 @@ defined('ABSPATH') || exit;
 
 /**
  * Plugin Name: Snap Tales
- * Version:     1.0.2
+ * Version:     1.1.3
  * Plugin URI:  https://beycanpress.com/snap-tales/
  * Description: Instagram Style Stories
  * Author:      BeycanPress LLC
@@ -28,7 +28,7 @@ require __DIR__ . '/vendor/autoload.php';
 use BeycanPress\SnapTales\PluginHero\Helpers;
 
 $args = [
-    'phpVersions' => [8.1, 8.2],
+    'phpVersions' => 8.1,
     'extensions' => [
         'curl',
         'file_get_contents',

@@ -32,13 +32,15 @@ class AdminStory extends Page
      */
     public function __construct()
     {
+        $param = defined('BP_SNAP_TALES_PRO_LOADED') ? esc_html__(' Premium', 'snap-tales') : '';
+
         parent::__construct([
             'priority' => 1,
             'subMenu' => true,
             'slug' => 'snap-tales',
             'icon' => 'dashicons-format-gallery',
-            'pageName' => esc_html__('Snap Tales', 'snap-tales'),
-            'subMenuPageName' => esc_html__('Stories', 'snap-tales')
+            'subMenuPageName' => esc_html__('Stories', 'snap-tales'),
+            'pageName' => sprintf(esc_html__('Snap Tales%s', 'tokenico'), $param),
         ]);
     }
 

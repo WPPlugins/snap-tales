@@ -4,8 +4,8 @@ Tags: Snap Tales, Instagram, Style, Stories, Users
 Requires at least: 5.0
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable Tag: 1.0.2
-Version: 1.0.2
+Stable Tag: 1.1.3
+Version: 1.1.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -109,6 +109,9 @@ You can easily translate with Loco translate.
 See: **<a href="https://beycanpress.gitbook.io/snap-tales-docs/installation" target="_blank">Snap Tales installation documentation</a>**
 
 == Changelog ==
+
+= 1.1.3 =
+* Changed: PHP version control
 
 = 1.0.2 =
 * Fixed: _load_textdomain_just_in_time early call
