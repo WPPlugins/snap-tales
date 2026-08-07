@@ -9,7 +9,7 @@ defined('ABSPATH') || exit;
 
 /**
  * Plugin Name: Snap Tales
- * Version:     1.1.3
+ * Version:     1.1.4
  * Plugin URI:  https://beycanpress.com/snap-tales/
  * Description: Instagram Style Stories
  * Author:      BeycanPress LLC
@@ -20,7 +20,7 @@ defined('ABSPATH') || exit;
  * Domain Path: /languages
  * Tags:        Instagram, Stories, Instagram Stories, Instagram Style Stories, Instagram Stories for WordPress, Instagram Style Stories for WordPress
  * Requires at least: 5.0
- * Tested up to: 6.8
+ * Tested up to: 7.0
  * Requires PHP: 8.1
 */
 
@@ -28,7 +28,7 @@ require __DIR__ . '/vendor/autoload.php';
 use BeycanPress\SnapTales\PluginHero\Helpers;
 
 $args = [
-    'phpVersions' => 8.1,
+    'phpVersions' => [8.1, 8.2, 8.3, 8.4],
     'extensions' => [
         'curl',
         'file_get_contents',
