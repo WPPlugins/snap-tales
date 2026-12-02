@@ -29,7 +29,7 @@ class DebugLogs extends Page
      */
     public function page(): void
     {
-        if ($_POST['delete'] ?? 0) {
+        if (($_POST['delete'] ?? 0) && check_admin_referer('snap_tales_delete_debug_logs')) {
             Helpers::deleteLogFile();
         }
 

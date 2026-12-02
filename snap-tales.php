@@ -9,7 +9,7 @@ defined('ABSPATH') || exit;
 
 /**
  * Plugin Name: Snap Tales
- * Version:     1.1.4
+ * Version:     1.1.5
  * Plugin URI:  https://beycanpress.com/snap-tales/
  * Description: Instagram Style Stories
  * Author:      BeycanPress LLC

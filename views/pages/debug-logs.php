@@ -7,6 +7,7 @@
     <br>
     <?php if ($logs) : ?>
     <form method="post" action="<?php echo esc_url($pageUrl) ?>">
+        <?php wp_nonce_field('snap_tales_delete_debug_logs'); ?>
         <button  type="submit" name="delete" value="1" class="button button-primary">
             <?php echo esc_html__('Delete old logs', 'snap-tales'); ?>
         </button>

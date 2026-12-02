@@ -50,7 +50,7 @@ trait Debug
                 'context' => print_r(array_merge(self::getProp('debugDefaultContext', []) ?? [], $context), true)
             ]);
 
-            $file = self::getProp('pluginDir') . 'debug.log';
+            $file = self::getLogFilePath();
 
             if ($wp_filesystem->exists($file)) {
                 $content = $wp_filesystem->get_contents($file) . $content;
@@ -62,12 +62,51 @@ trait Debug
     }
 
     /**
+     * The log holds order and customer data. Inside the plugin folder the web
+     * server hands it to anyone who asks for it, so it lives in an uploads
+     * folder with a random name, an index.php and a deny-all .htaccess. A log
+     * left in the plugin folder by an older version is moved there.
+     * @return string
+     */
+    public static function getLogFilePath(): string
+    {
+        $option = self::getProp('pluginKey') . '_log_dir';
+
+        if (!$name = get_option($option)) {
+            // wp_generate_password() does not exist yet while the plugins load
+            $name = self::getProp('pluginKey') . '-logs-' . bin2hex(random_bytes(12));
+            update_option($option, $name, false);
+        }
+
+        $dir = trailingslashit(wp_upload_dir(null, false)['basedir']) . $name . '/';
+        $file = $dir . 'debug.log';
+
+        if (!is_dir($dir)) {
+            wp_mkdir_p($dir);
+            // @phpcs:ignore
+            @file_put_contents($dir . 'index.php', "<?php // Silence is golden.\n");
+            // @phpcs:ignore
+            @file_put_contents($dir . '.htaccess', "<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nDeny from all\n</IfModule>\n");
+
+            $legacy = self::getProp('pluginDir') . 'debug.log';
+            foreach ([$legacy => $file, $legacy . '.1' => $file . '.1'] as $from => $to) {
+                if (file_exists($from)) {
+                    // @phpcs:ignore
+                    @rename($from, $to);
+                }
+            }
+        }
+
+        return $file;
+    }
+
+    /**
      * @return ?string
      */
     public static function getLogFile(): ?string
     {
         global $wp_filesystem;
-        $file = self::getProp('pluginDir') . 'debug.log';
+        $file = self::getLogFilePath();
         if (file_exists($file)) {
             return $wp_filesystem->get_contents($file);
         } else {
@@ -80,8 +119,10 @@ trait Debug
      */
     public static function deleteLogFile(): void
     {
-        if (file_exists(self::getProp('pluginDir') . 'debug.log')) {
-            wp_delete_file(self::getProp('pluginDir') . 'debug.log');
+        $file = self::getLogFilePath();
+
+        if (file_exists($file)) {
+            wp_delete_file($file);
         }
     }
 }

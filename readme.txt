@@ -4,8 +4,8 @@ Tags: Snap Tales, Instagram, Style, Stories, Users
 Requires at least: 5.0
 Tested up to: 7.0
 Requires PHP: 8.1
-Stable Tag: 1.1.4
-Version: 1.1.4
+Stable Tag: 1.1.5
+Version: 1.1.5
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -109,6 +109,14 @@ You can easily translate with Loco translate.
 See: **<a href="https://beycanpress.gitbook.io/snap-tales-docs/installation" target="_blank">Snap Tales installation documentation</a>**
 
 == Changelog ==
+
+= 1.1.5 =
+* Security: database queries no longer put request values into the SQL text; the sort column and direction come from an allowlist
+* Security: saving, importing, exporting and resetting the settings needs the settings page capability
+* Security: dismissing a notice needs the manage_options capability and a nonce; the deactivation feedback route needs activate_plugins
+* Security: deleting the debug log needs a nonce, and the debug log is kept outside the plugin folder
+* Security: a REST middleware runs only on the routes it belongs to
+* Security: escaped output uses a fixed allowlist of tags
 
 = 1.1.4 =
 * Fixed: MariaDB compatibility on the story queries
